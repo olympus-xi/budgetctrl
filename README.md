@@ -2,7 +2,7 @@
 
 เว็บแอปจัดการการเงินส่วนตัวแบบหลายหน้า ทำงานบนเบราว์เซอร์ รองรับ PWA/ออฟไลน์ เก็บข้อมูลในเครื่องผ่าน `localStorage`
 
-🔗 **ใช้งานออนไลน์:** https://zetxero-ceo.github.io/budgetctrl/
+🔗 **ใช้งานออนไลน์:** https://olympus-xi.github.io/budgetctrl/
 
 ---
 
