@@ -45,7 +45,7 @@ budgetctrl/
 ## 🚀 วิธีใช้งาน
 
 ### ออนไลน์
-เปิด https://zetxero-ceo.github.io/budgetctrl/
+เปิด https://olympus-xi.github.io/budgetctrl/
 
 ### ในเครื่อง
 เปิดไฟล์ `index.html` ในเบราว์เซอร์ได้ทันที — หรือรันผ่าน local server:
